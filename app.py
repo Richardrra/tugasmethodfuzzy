@@ -51,7 +51,7 @@ def fuzzifikasi_tinggi(x):
         return 1.0
 
 # --- HEADER ---
-st.title("🎓 Tugas Praktikum Logika Fuzzy")
+st.title(" Tugas Praktikum Logika Fuzzy")
 st.subheader("Kasus 1: Penilaian Mahasiswa")
 st.info("Aplikasi ini menghitung derajat keanggotaan nilai ujian mahasiswa ke dalam kategori Rendah, Sedang, dan Tinggi.")
 
@@ -78,7 +78,7 @@ if mu_tinggi > max_val:
 col1, col2 = st.columns([3, 2])
 
 with col1:
-    st.markdown("### 📈 Grafik Himpunan Fuzzy")
+    st.markdown("###  Grafik Himpunan Fuzzy")
     
     # Plotting
     x = np.linspace(0, 100, 500)
@@ -104,14 +104,14 @@ with col1:
     st.pyplot(fig)
 
 with col2:
-    st.markdown("### 🧮 Perhitungan Derajat")
+    st.markdown("###  Perhitungan Derajat")
     
     st.metric(label="μ Rendah", value=f"{mu_rendah:.2f}")
     st.metric(label="μ Sedang", value=f"{mu_sedang:.2f}")
     st.metric(label="μ Tinggi", value=f"{mu_tinggi:.2f}")
 
     st.markdown("---")
-    st.markdown("### 💡 Implementasi Hasil")
+    st.markdown("###  Implementasi Hasil")
     
     # Card hasil
     st.success(f"Berdasarkan nilai **{nilai_input}**, kategori nilai mahasiswa cenderung: **{hasil_label.upper()}**")
@@ -122,6 +122,3 @@ with col2:
         st.write(f"- μ Tinggi({nilai_input}) = {mu_tinggi:.2f}")
         st.caption("Hasil diambil dari nilai derajat keanggotaan tertinggi.")
 
-# Footer
-st.markdown("---")
-st.caption("Dibuat untuk Tugas Praktikum Logika Fuzzy - Implementasi Streamlit")
